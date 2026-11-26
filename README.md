@@ -35,7 +35,7 @@ Run:
 ./RepoPilot
 
 ## Demo
-(Add demo video link)
-
+[(Add demo video link)
+](https://youtu.be/Oa5Proh_e4s?si=PFFg8b5Tu55bbjDw)
 ## Author
 Amkele Cele
