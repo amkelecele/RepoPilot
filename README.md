@@ -1,6 +1,6 @@
 # RepoPilot
 
-RepoPilot is a desktop application built with Qt and C++ that generates project structures from prompts.
+RepoPilot is a C++ desktop application built with Qt and C++ that generates project structures and files from prompts. Created for a devpost hackathon where I had to use a ASI:ONE API in some capacity
 
 ## Features
 - Generate projects from prompts
@@ -19,10 +19,6 @@ RepoPilot is a desktop application built with Qt and C++ that generates project 
 
 ## How to Run
 
-Clone:
-
-git clone <repo-url>
-
 Build:
 
 mkdir build
@@ -35,7 +31,7 @@ Run:
 ./RepoPilot
 
 ## Demo
-[(Add demo video link)
+[(Video link)
 ](https://youtu.be/Oa5Proh_e4s?si=PFFg8b5Tu55bbjDw)
 ## Author
 Amkele Cele
